@@ -31,9 +31,9 @@
     "url": "https://github.com/twbs/bootstrap-sass/issues"
   },
   "devDependencies": {
-    "node-sass": "~3.4.2",
+    "node-sass": "~9.0.0",
     "mincer": "~1.3",
-    "ejs": "~2.3"
+    "ejs": "~3.1"
   },
   "gitHead": "a73cc0f0e5c794206e9a70bc0b67e67cf37c1bca",
   "homepage": "https://github.com/twbs/bootstrap-sass#readme",
